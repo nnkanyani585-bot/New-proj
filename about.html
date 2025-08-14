@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About | Sunrise Primary School</title>
+    <meta name="description" content="Learn about Sunrise Primary School's mission, values, and leadership." />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="logo" href="index.html">Sunrise Primary <span class="badge">K-6</span></a>
+        <nav class="main-nav" aria-label="Primary navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html" class="active" aria-current="page">About</a>
+          <a href="admissions.html">Admissions</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="container">
+          <h1>About Our School</h1>
+          <p>Since 1998, we have been growing curious minds and kind hearts in our community.</p>
+        </div>
+      </section>
+
+      <section>
+        <div class="container grid grid-3">
+          <article class="card">
+            <h3>Our Mission</h3>
+            <p>
+              To provide a joyful, inclusive learning environment that builds strong academic
+              foundations and lifelong character.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Our Values</h3>
+            <ul class="list">
+              <li>Respect and empathy</li>
+              <li>Integrity and responsibility</li>
+              <li>Curiosity and creativity</li>
+              <li>Community and service</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Our Approach</h3>
+            <p>
+              We blend structured literacy and numeracy with hands-on projects in arts, science,
+              and technology. Play, movement, and outdoor time are essential parts of every day.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section>
+        <div class="container banner">
+          <div>
+            <h2 class="section-title">Message from the Principal</h2>
+            <p class="section-subtitle">
+              "Every child deserves to feel seen, supported, and challenged. We partner with
+              families to make that a reality for each learner at Sunrise."
+            </p>
+            <p class="muted">— Ms. A. Carter, Principal</p>
+          </div>
+          <div class="illustration" aria-hidden="true"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container content">
+        <div>© <span id="year"></span> Sunrise Primary School</div>
+        <div class="links">
+          <a href="about.html" aria-current="page">About</a>
+          <a href="admissions.html">Admissions</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  </body>
+  </html>
+
+

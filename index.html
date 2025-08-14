@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sunrise Primary School</title>
+    <meta name="description" content="A welcoming place to learn, grow, and thrive. Sunrise Primary School website." />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <a href="#main" class="visually-hidden-focusable">Skip to content</a>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="logo" href="index.html">Sunrise Primary <span class="badge">K-6</span></a>
+        <nav class="main-nav" aria-label="Primary navigation">
+          <a href="index.html" class="active" aria-current="page">Home</a>
+          <a href="about.html">About</a>
+          <a href="admissions.html">Admissions</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="container">
+          <h1>Inspiring Bright Futures</h1>
+          <p>
+            At Sunrise Primary School, we nurture curiosity, kindness, and confidence. Our
+            dedicated teachers and supportive community help every child shine.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="admissions.html">Apply Now</a>
+            <a class="btn btn-outline" href="about.html">Discover Our School</a>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="container grid grid-3">
+          <article class="card">
+            <h3>Safe, Caring Community</h3>
+            <p>We prioritize a warm, inclusive environment where every student feels valued.</p>
+          </article>
+          <article class="card">
+            <h3>Strong Academics</h3>
+            <p>Foundational literacy and numeracy paired with creative arts and STEM.</p>
+          </article>
+          <article class="card">
+            <h3>Enrichment & Clubs</h3>
+            <p>Sports, music, art, coding club, and more to explore talents and interests.</p>
+          </article>
+        </div>
+      </section>
+
+      <section>
+        <div class="container banner">
+          <div>
+            <h2 class="section-title">Partnering with Families</h2>
+            <p class="section-subtitle">
+              We believe education is a team effort. Regular communication, family events, and
+              volunteer opportunities keep you involved in your child's learning.
+            </p>
+            <a class="btn btn-primary" href="contact.html">Get in Touch</a>
+          </div>
+          <div class="illustration" aria-hidden="true"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container content">
+        <div>© <span id="year"></span> Sunrise Primary School</div>
+        <div class="links">
+          <a href="about.html">About</a>
+          <a href="admissions.html">Admissions</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Simple inline script only to update the year; remove safely if not desired.
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+    <style>
+      /* Utility to make skip link visible only on focus */
+      .visually-hidden-focusable {
+        position: absolute;
+        top: -40px;
+        left: 0;
+        background: #000;
+        color: #fff;
+        padding: 8px 10px;
+        z-index: 100;
+        border-radius: 6px;
+      }
+      .visually-hidden-focusable:focus {
+        top: 10px;
+      }
+    </style>
+  </body>
+</html>
+
+
